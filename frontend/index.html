@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cloud Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage">
+  <div class="login-card">
+    <h2>☁️ CloudPanel</h2>
+
+    <input id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+  </div>
+</div>
+
+<!-- APP -->
+<div id="appPage" style="display:none;">
+  <h2>Dashboard</h2>
+
+  <button onclick="logout()">Logout</button>
+
+  <div>
+    <h3>Add App</h3>
+    <input id="appName" placeholder="App name">
+    <select id="cloudType">
+      <option>AWS</option>
+      <option>Azure</option>
+      <option>GCP</option>
+    </select>
+    <button onclick="addApp()">Add</button>
+  </div>
+
+  <ul id="appList"></ul>
+
+  <canvas id="cloudChart"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
